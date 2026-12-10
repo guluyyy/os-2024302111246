@@ -1,0 +1,9 @@
+# 仅排除可由 Makefile 重建的文件。
+/build/
+/kernel/kernel
+/user/usys.S
+/user/_*
+/mkfs/mkfs
+/fs.img
+/fs.img.tmp
+/support/__pycache__/
